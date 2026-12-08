@@ -145,14 +145,19 @@ app.post('/api/tasks/:id/undo', route(async (t) => {
 
 // ───────────── Start ─────────────
 
-try {
-  await getState() // fail early with a clear message if setup is incomplete
-} catch (e) {
-  console.error('\nCould not read from Supabase: ' + (e.message || e))
-  console.error('  - Did you run supabase/schema.sql in the Supabase SQL Editor?')
-  console.error('  - Are SUPABASE_URL and SUPABASE_SECRET_KEY in .env correct?\n')
-  process.exit(1)
-}
+export default app // Vercel imports this
 
-if (fs.existsSync('dist')) app.use(express.static('dist'))
-app.listen(3001, () => console.log('TaskFlow API running on http://localhost:3001 (Supabase)'))
+// Only run as a standalone server on your own computer, not on Vercel
+if (!process.env.VERCEL) {
+  try {
+    await getState() // fail early with a clear message if setup is incomplete
+  } catch (e) {
+    console.error('\nCould not read from Supabase: ' + (e.message || e))
+    console.error('  - Did you run supabase/schema.sql in the Supabase SQL Editor?')
+    console.error('  - Are SUPABASE_URL and SUPABASE_SECRET_KEY in .env correct?\n')
+    process.exit(1)
+  }
+
+  if (fs.existsSync('dist')) app.use(express.static('dist'))
+  app.listen(3001, () => console.log('TaskFlow API running on http://localhost:3001 (Supabase)'))
+}

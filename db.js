@@ -4,8 +4,10 @@ import { createClient } from '@supabase/supabase-js'
 const { SUPABASE_URL, SUPABASE_SECRET_KEY } = process.env
 
 if (!SUPABASE_URL || !SUPABASE_SECRET_KEY) {
-  console.error('\nMissing Supabase settings.')
-  console.error('Copy .env.example to .env, then fill in SUPABASE_URL and SUPABASE_SECRET_KEY.\n')
+  const msg = 'Missing Supabase settings: set SUPABASE_URL and SUPABASE_SECRET_KEY.'
+  if (process.env.VERCEL) throw new Error(msg) // shows up in Vercel's logs
+  console.error('\n' + msg)
+  console.error('Copy .env.example to .env, then fill in both values.\n')
   process.exit(1)
 }
 
