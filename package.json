@@ -1,0 +1,29 @@
+{
+  "name": "taskflow",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node node_modules/concurrently/dist/bin/concurrently.js -k \"node server.js\" \"node node_modules/vite/bin/vite.js\"",
+    "build": "node node_modules/vite/bin/vite.js build",
+    "start": "node server.js",
+    "migrate": "node scripts/migrate-json-to-supabase.js"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.13.0",
+    "@emotion/styled": "^11.13.0",
+    "@mui/material": "^6.1.0",
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.19.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "concurrently": "^8.2.2",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}

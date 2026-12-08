@@ -1,0 +1,320 @@
+{
+  "tasks": [
+    {
+      "title": "5esssddddd",
+      "category": "General",
+      "priority": "high",
+      "deadline": "2026-12-07T18:21",
+      "recurrence": "none",
+      "amount": "",
+      "installments": 1,
+      "items": [],
+      "id": "29523311-794a-470e-aeab-daeb2eda40b0",
+      "status": "completed",
+      "createdAt": "2026-12-07T07:38:40.199Z",
+      "earned": 0.5,
+      "versions": [
+        {
+          "at": "2026-12-07T07:38:53.252Z",
+          "data": {
+            "title": "5esss",
+            "category": "General",
+            "priority": "high",
+            "deadline": "2026-12-07T18:21",
+            "recurrence": "none",
+            "amount": "",
+            "installments": 1,
+            "items": [],
+            "id": "29523311-794a-470e-aeab-daeb2eda40b0",
+            "status": "active",
+            "createdAt": "2026-12-07T07:38:40.199Z",
+            "earned": 0
+          }
+        },
+        {
+          "at": "2026-12-07T07:39:03.851Z",
+          "data": {
+            "title": "5esssddddd",
+            "category": "General",
+            "priority": "high",
+            "deadline": "2026-12-07T18:21",
+            "recurrence": "none",
+            "amount": "",
+            "installments": 1,
+            "items": [],
+            "id": "29523311-794a-470e-aeab-daeb2eda40b0",
+            "status": "active",
+            "createdAt": "2026-12-07T07:38:40.199Z",
+            "earned": 0
+          }
+        }
+      ],
+      "completedAt": "2026-12-07T07:39:03.852Z"
+    },
+    {
+      "title": "eeee",
+      "category": "Attendance",
+      "priority": "high",
+      "deadline": "2026-12-07T19:03",
+      "recurrence": "none",
+      "amount": "",
+      "installments": 1,
+      "items": [],
+      "id": "ba14c3fa-bc7c-44d2-a89e-3fb066911107",
+      "status": "completed",
+      "createdAt": "2026-12-07T07:39:50.579Z",
+      "earned": 1,
+      "versions": [
+        {
+          "at": "2026-12-07T07:39:59.906Z",
+          "data": {
+            "title": "eeee",
+            "category": "Attendance",
+            "priority": "high",
+            "deadline": "2026-12-07T19:03",
+            "recurrence": "none",
+            "amount": "",
+            "installments": 1,
+            "items": [],
+            "id": "ba14c3fa-bc7c-44d2-a89e-3fb066911107",
+            "status": "active",
+            "createdAt": "2026-12-07T07:39:50.579Z",
+            "earned": 0
+          }
+        }
+      ],
+      "completedAt": "2026-12-07T07:39:59.906Z"
+    },
+    {
+      "title": "rerererer",
+      "category": "Grocery",
+      "priority": "high",
+      "deadline": "2026-12-11T18:41",
+      "recurrence": "monthly",
+      "amount": "",
+      "installments": 1,
+      "items": [
+        {
+          "text": "chicken",
+          "done": true
+        },
+        {
+          "text": "ham",
+          "done": true
+        },
+        {
+          "text": "tinapay",
+          "done": true
+        }
+      ],
+      "id": "d539f4ff-8d45-4cc3-b5f6-0f9af12e4afe",
+      "status": "completed",
+      "createdAt": "2026-12-07T07:41:29.788Z",
+      "earned": 1,
+      "versions": [
+        {
+          "at": "2026-12-07T07:41:55.823Z",
+          "data": {
+            "title": "rerererer",
+            "category": "Grocery",
+            "priority": "high",
+            "deadline": "2026-12-11T18:41",
+            "recurrence": "monthly",
+            "amount": "",
+            "installments": 1,
+            "items": [
+              {
+                "text": "chicken",
+                "done": false
+              },
+              {
+                "text": "ham",
+                "done": false
+              },
+              {
+                "text": "tinapay",
+                "done": false
+              }
+            ],
+            "id": "d539f4ff-8d45-4cc3-b5f6-0f9af12e4afe",
+            "status": "active",
+            "createdAt": "2026-12-07T07:41:29.788Z",
+            "earned": 0
+          }
+        },
+        {
+          "at": "2026-12-07T07:41:56.759Z",
+          "data": {
+            "title": "rerererer",
+            "category": "Grocery",
+            "priority": "high",
+            "deadline": "2026-12-11T18:41",
+            "recurrence": "monthly",
+            "amount": "",
+            "installments": 1,
+            "items": [
+              {
+                "text": "chicken",
+                "done": true
+              },
+              {
+                "text": "ham",
+                "done": false
+              },
+              {
+                "text": "tinapay",
+                "done": false
+              }
+            ],
+            "id": "d539f4ff-8d45-4cc3-b5f6-0f9af12e4afe",
+            "status": "active",
+            "createdAt": "2026-12-07T07:41:29.788Z",
+            "earned": 0
+          }
+        },
+        {
+          "at": "2026-12-07T07:41:57.712Z",
+          "data": {
+            "title": "rerererer",
+            "category": "Grocery",
+            "priority": "high",
+            "deadline": "2026-12-11T18:41",
+            "recurrence": "monthly",
+            "amount": "",
+            "installments": 1,
+            "items": [
+              {
+                "text": "chicken",
+                "done": true
+              },
+              {
+                "text": "ham",
+                "done": true
+              },
+              {
+                "text": "tinapay",
+                "done": false
+              }
+            ],
+            "id": "d539f4ff-8d45-4cc3-b5f6-0f9af12e4afe",
+            "status": "active",
+            "createdAt": "2026-12-07T07:41:29.788Z",
+            "earned": 0
+          }
+        },
+        {
+          "at": "2026-12-07T07:42:01.035Z",
+          "data": {
+            "title": "rerererer",
+            "category": "Grocery",
+            "priority": "high",
+            "deadline": "2026-12-11T18:41",
+            "recurrence": "monthly",
+            "amount": "",
+            "installments": 1,
+            "items": [
+              {
+                "text": "chicken",
+                "done": true
+              },
+              {
+                "text": "ham",
+                "done": true
+              },
+              {
+                "text": "tinapay",
+                "done": true
+              }
+            ],
+            "id": "d539f4ff-8d45-4cc3-b5f6-0f9af12e4afe",
+            "status": "active",
+            "createdAt": "2026-12-07T07:41:29.788Z",
+            "earned": 0
+          }
+        }
+      ],
+      "completedAt": "2026-12-07T07:42:01.035Z"
+    },
+    {
+      "title": "rerererer",
+      "category": "Grocery",
+      "priority": "high",
+      "deadline": "2027-01-11T18:41",
+      "recurrence": "monthly",
+      "amount": "",
+      "installments": 1,
+      "items": [
+        {
+          "text": "chicken",
+          "done": false
+        },
+        {
+          "text": "ham",
+          "done": false
+        },
+        {
+          "text": "tinapay",
+          "done": false
+        }
+      ],
+      "id": "1b025988-fff6-4d2c-ba23-6b20c4163a7e",
+      "status": "active",
+      "createdAt": "2026-12-07T07:42:01.035Z",
+      "earned": 0,
+      "versions": []
+    }
+  ],
+  "audit": [
+    {
+      "at": "2026-12-07T07:42:01.035Z",
+      "action": "Completed (+1 points)",
+      "task": "rerererer"
+    },
+    {
+      "at": "2026-12-07T07:41:57.712Z",
+      "action": "Edited",
+      "task": "rerererer"
+    },
+    {
+      "at": "2026-12-07T07:41:56.759Z",
+      "action": "Edited",
+      "task": "rerererer"
+    },
+    {
+      "at": "2026-12-07T07:41:55.823Z",
+      "action": "Edited",
+      "task": "rerererer"
+    },
+    {
+      "at": "2026-12-07T07:41:29.788Z",
+      "action": "Created",
+      "task": "rerererer"
+    },
+    {
+      "at": "2026-12-07T07:39:59.906Z",
+      "action": "Completed (+1 points)",
+      "task": "eeee"
+    },
+    {
+      "at": "2026-12-07T07:39:50.579Z",
+      "action": "Created",
+      "task": "eeee"
+    },
+    {
+      "at": "2026-12-07T07:39:03.852Z",
+      "action": "Completed (+0.5 points)",
+      "task": "5esssddddd"
+    },
+    {
+      "at": "2026-12-07T07:38:53.252Z",
+      "action": "Edited",
+      "task": "5esssddddd"
+    },
+    {
+      "at": "2026-12-07T07:38:40.199Z",
+      "action": "Created",
+      "task": "5esss"
+    }
+  ],
+  "points": 2.5
+}
